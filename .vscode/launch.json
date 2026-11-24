@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: 현재 파일 (프로젝트 루트에서 실행)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "python": "/home/shtech/miniconda3/bin/python",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
